@@ -33,7 +33,7 @@ class Autopista
 
         while (true)
         {
-            // Eliminar los vehículos que llegaron al final
+
             for (int i = vehiculos.Count - 1; i >= 0; i--)
             {
                 if (vehiculos[i].Columna >= config.Columnas)
@@ -42,7 +42,7 @@ class Autopista
                 }
             }
 
-            // Actualizar los vehículos de derecha a izquierda
+
             for (int columna = config.Columnas - 1; columna >= 0; columna--)
             {
                 for (int i = 0; i < vehiculos.Count; i++)
@@ -158,7 +158,7 @@ class Autopista
 
     private void DibujarAutopista()
     {
-        // Calcular la posición para centrar la autopista
+
         int inicio = (Console.WindowHeight - (config.Carriles + 2)) / 2;
 
         if (inicio < 0)
@@ -166,22 +166,21 @@ class Autopista
             inicio = 0;
         }
 
-        // Dibujar la línea superior
         Console.SetCursorPosition(0, inicio);
         Console.WriteLine(new string('=', config.Columnas));
 
-        // Dibujar las tres filas de circulación
+
         for (int i = 0; i < config.Carriles; i++)
         {
             char[] fila = new char[config.Columnas];
 
-            // Dejar la fila vacía
+
             for (int j = 0; j < config.Columnas; j++)
             {
                 fila[j] = ' ';
             }
 
-            // Colocar los vehículos en sus posiciones
+
             foreach (Vehiculo v in vehiculos)
             {
                 if (v.Carril == i && v.Columna >= 0 &&
@@ -191,12 +190,11 @@ class Autopista
                 }
             }
 
-            // Mostrar la fila
+
             Console.SetCursorPosition(0, inicio + i + 1);
             Console.Write(new string(fila));
         }
 
-        // Dibujar la línea inferior
         Console.SetCursorPosition(0, inicio + config.Carriles + 1);
         Console.Write(new string('=', config.Columnas));
     }

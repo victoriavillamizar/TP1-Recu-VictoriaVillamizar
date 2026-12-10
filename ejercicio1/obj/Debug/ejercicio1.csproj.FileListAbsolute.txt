@@ -1,0 +1,7 @@
+C:\Users\juegu\source\repos\TP1-Recu-VictoriaVillamizar\ejercicio1\bin\Debug\ejercicio1.exe.config
+C:\Users\juegu\source\repos\TP1-Recu-VictoriaVillamizar\ejercicio1\bin\Debug\ejercicio1.exe
+C:\Users\juegu\source\repos\TP1-Recu-VictoriaVillamizar\ejercicio1\bin\Debug\ejercicio1.pdb
+C:\Users\juegu\source\repos\TP1-Recu-VictoriaVillamizar\ejercicio1\obj\Debug\ejercicio1.csproj.AssemblyReference.cache
+C:\Users\juegu\source\repos\TP1-Recu-VictoriaVillamizar\ejercicio1\obj\Debug\ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\juegu\source\repos\TP1-Recu-VictoriaVillamizar\ejercicio1\obj\Debug\ejercicio1.exe
+C:\Users\juegu\source\repos\TP1-Recu-VictoriaVillamizar\ejercicio1\obj\Debug\ejercicio1.pdb
